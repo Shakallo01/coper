@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Incident Archive - Community Peace Reporters Network</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Stylesheet/archive.css">
+    <script src="Javascript/archive.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-img">
+                        <img src="images/coperlogo.png" alt="C.O.P.E.R Logo">
+                    </div>
+                    <div class="logo-text">
+                        <h1>COMMUNITY PEACE</h1>
+                        <p>REPORTERS NETWORK</p>
+                    </div>
+                </div>
+                
+                <button class="hamburger" id="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                          <li><a href="reports.html">Report Incidents</a></li>
+                        <li><a href="#">Incident Archive</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <a href="reports.html" class="btn">Report Incident</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Breadcrumb -->
+    <div class="breadcrumb">
+        <div class="container">
+            <div class="breadcrumb-content">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span class="current">Incident Archive</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Archive Header -->
+    <section class="archive-header">
+        <div class="container">
+            <h1>Incident Archive</h1>
+            <p>Access our comprehensive database of past incidents, documents, images, and videos for research and reference purposes. Filter by type, status, date, or keywords to find specific cases.</p>
+        </div>
+    </section>
+
+    <!-- Search and Filters -->
+    <section class="search-filters">
+        <div class="container">
+            <div class="search-box">
+                <input type="text" placeholder="Search incidents by keyword, location, or tags..." id="search-input">
+                <button id="search-button"><i class="fas fa-search"></i></button>
+            </div>
+            
+            <div class="filter-options">
+                <div class="filter-group">
+                    <label for="incident-type">Incident Type</label>
+                    <select id="incident-type">
+                        <option value="">All Types</option>
+                        <option value="conflict">Community Conflict</option>
+                        <option value="dispute">Neighborhood Dispute</option>
+                        <option value="vandalism">Vandalism</option>
+                        <option value="violence">Violence</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="status">Status</label>
+                    <select id="status">
+                        <option value="">All Statuses</option>
+                        <option value="resolved">Resolved</option>
+                        <option value="ongoing">Ongoing</option>
+                        <option value="new">New</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="media-type">Media Type</label>
+                    <select id="media-type">
+                        <option value="">All Media</option>
+                        <option value="image">Images</option>
+                        <option value="video">Videos</option>
+                        <option value="document">Documents</option>
+                    </select>
+                </div>
+                
+                <div class="filter-group">
+                    <label for="date-range">Date Range</label>
+                    <input type="date" id="date-from">
+                    <span>to</span>
+                    <input type="date" id="date-to">
+                </div>
+            </div>
+            
+            <div class="filter-actions">
+                <div class="results-count">Showing 12 of 48 incidents</div>
+                <button class="btn" id="apply-filters">Apply Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Archive Grid -->
+    <section class="archive-container">
+        <div class="container">
+            <div class="archive-grid">
+                <div class="archive-item">
+                    <div class="archive-media" style="background-image: url('images/prk.jpg');">
+                        <span class="media-type">Image</span>
+                        <span class="status-badge status-resolved">Resolved</span>
+                    </div>
+                    <div class="archive-content">
+                        <h3>Community Park Dispute</h3>
+                        <div class="archive-meta">
+                            <span><i class="far fa-calendar"></i> Aug 15, 2025</span>
+                            <span><i class="far fa-folder"></i> Conflict</span>
+                        </div>
+                        <div class="archive-excerpt">
+                            <p>Dispute over park usage between residents and local businesses was successfully mediated through community dialogue.</p>
+                        </div>
+                        <div class="archive-tags">
+                            <span class="tag">park</span>
+                            <span class="tag">mediation</span>
+                            <span class="tag">community</span>
+                        </div>
+                        <a href="#" class="btn">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="archive-item">
+                    <div class="archive-media" style="background-image: url('images/report.jpg');">
+                        <span class="media-type">Document</span>
+                        <span class="status-badge status-ongoing">Ongoing</span>
+                    </div>
+                    <div class="archive-content">
+                        <h3>Neighborhood Watch Report</h3>
+                        <div class="archive-meta">
+                            <span><i class="far fa-calendar"></i> Aug 10, 2025</span>
+                            <span><i class="far fa-folder"></i> Documentation</span>
+                        </div>
+                        <div class="archive-excerpt">
+                            <p>Quarterly report on neighborhood watch activities and incident prevention strategies implemented in the community.</p>
+                        </div>
+                        <div class="archive-tags">
+                            <span class="tag">watch</span>
+                            <span class="tag">prevention</span>
+                            <span class="tag">security</span>
+                        </div>
+                        <a href="#" class="btn">Download PDF</a>
+                    </div>
+                </div>
+                
+                <div class="archive-item">
+                    <div class="archive-media" style="background-image: url('images/cmp.jpg');">
+                        <span class="media-type">Video</span>
+                        <span class="status-badge status-resolved">Resolved</span>
+                    </div>
+                    <div class="archive-content">
+                        <h3>Community Dialogue Session</h3>
+                        <div class="archive-meta">
+                            <span><i class="far fa-calendar"></i> Aug 5, 2025</span>
+                            <span><i class="far fa-folder"></i> Dialogue</span>
+                        </div>
+                        <div class="archive-excerpt">
+                            <p>Recording of the community dialogue session about improving local services and addressing neighborhood concerns.</p>
+                        </div>
+                        <div class="archive-tags">
+                            <span class="tag">dialogue</span>
+                            <span class="tag">services</span>
+                            <span class="tag">recording</span>
+                        </div>
+                        <a href="#" class="btn">Watch Video</a>
+                    </div>
+                </div>
+                
+                <div class="archive-item">
+                    <div class="archive-media" style="background-image: url('images/garden.webp');">
+                        <span class="media-type">Image</span>
+                        <span class="status-badge status-resolved">Resolved</span>
+                    </div>
+                    <div class="archive-content">
+                        <h3>Community Garden Resolution</h3>
+                        <div class="archive-meta">
+                            <span><i class="far fa-calendar"></i> Jul 28, 2025</span>
+                            <span><i class="far fa-folder"></i> Dispute</span>
+                        </div>
+                        <div class="archive-excerpt">
+                            <p>How a disputed vacant lot was transformed into a community garden through mediated discussions between residents.</p>
+                        </div>
+                        <div class="archive-tags">
+                            <span class="tag">garden</span>
+                            <span class="tag">transformation</span>
+                            <span class="tag">green space</span>
+                        </div>
+                        <a href="#" class="btn">View Details</a>
+                    </div>
+                </div>
+                
+                <div class="archive-item">
+                    <div class="archive-media" style="background-image: url('images/group.jpg');">
+                        <span class="media-type">Document</span>
+                        <span class="status-badge status-new">New</span>
+                    </div>
+                    <div class="archive-content">
+                        <h3>Youth Program Proposal</h3>
+                        <div class="archive-meta">
+                            <span><i class="far fa-calendar"></i> Jul 22, 2025</span>
+                            <span><i class="far fa-folder"></i> Initiative</span>
+                        </div>
+                        <div class="archive-excerpt">
+                            <p>Proposal for a new youth engagement program aimed at reducing neighborhood tensions through creative activities.</p>
+                        </div>
+                        <div class="archive-tags">
+                            <span class="tag">youth</span>
+                            <span class="tag">program</span>
+                            <span class="tag">proposal</span>
+                        </div>
+                        <a href="#" class="btn">Read More</a>
+                    </div>
+                </div>
+                
+                <div class="archive-item">
+                    <div class="archive-media" style="background-image: url('images/mant.webp');">
+                        <span class="media-type">Image</span>
+                        <span class="status-badge status-ongoing">Ongoing</span>
+                    </div>
+                    <div class="archive-content">
+                        <h3>Street Maintenance Issue</h3>
+                        <div class="archive-meta">
+                            <span><i class="far fa-calendar"></i> Jul 15, 2025</span>
+                            <span><i class="far fa-folder"></i> Infrastructure</span>
+                        </div>
+                        <div class="archive-excerpt">
+                            <p>Documentation of street maintenance issues causing disputes between residents and local authorities.</p>
+                        </div>
+                        <div class="archive-tags">
+                            <span class="tag">infrastructure</span>
+                            <span class="tag">maintenance</span>
+                            <span class="tag">streets</span>
+                        </div>
+                        <a href="#" class="btn">View Details</a>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="pagination">
+                <div class="pagination-item">
+                    <a href="#" class="pagination-link"><i class="fas fa-chevron-left"></i></a>
+                </div>
+                <div class="pagination-item">
+                    <a href="#" class="pagination-link active">1</a>
+                </div>
+                <div class="pagination-item">
+                    <a href="#" class="pagination-link">2</a>
+                </div>
+                <div class="pagination-item">
+                    <a href="#" class="pagination-link">3</a>
+                </div>
+                <div class="pagination-item">
+                    <a href="#" class="pagination-link">4</a>
+                </div>
+                <div class="pagination-item">
+                    <a href="#" class="pagination-link"><i class="fas fa-chevron-right"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>About C.O.P.E.R</h3>
+                    <p>The Community Peace Reporters Network is a non-profit organization dedicated to building peaceful communities through ethical reporting and conflict resolution.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#">Home</a></li>
+                        <li><a href="about.html">Our Programs</a></li>
+                        <li><a href="archive.html">Incident Archive</a></li>
+                        <li><a href="archive.html">Training Resources</a></li>
+                        <li><a href="get-involved.html">Volunteer</a></li>
+                        <li><a href="reports.html">Report Incidents</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> No 12 Lingu Crescent Wuse 2 Abuja</li>
+                        <li><i class="fas fa-phone"></i>+234 802 361 8600</li>
+                        <li><i class="fas fa-envelope"></i> info@communitypeace.org</li>
+                    </ul>
+                </div>
+                <div id="contact" class="footer-column">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Community Peace Reporters Network (C.O.P.E.R). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+</body>
+</html>

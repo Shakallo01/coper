@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Incident - Community Peace Reporters Network</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="Stylesheet/reports.css">
+    <script src="Javascript/reports.js"></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <div class="logo-img">
+                        <img src="images/coperlogo.png" alt="C.O.P.E.R Logo">
+                    </div>
+                    <div class="logo-text">
+                        <h1>COMMUNITY PEACE</h1>
+                        <p>REPORTERS NETWORK</p>
+                    </div>
+                </div>
+                
+                <button class="hamburger" id="hamburger-menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+                
+                <nav id="main-nav">
+                    <ul>
+                        <li><a href="index.html" class="active">Home</a></li>
+                          <li><a href="#">Report Incidents</a></li>
+                        <li><a href="archive.html">Incident Archive</a></li>
+                        <li><a href="get-involved.html">Get Involved</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </nav>
+                <a href="reports.html" class="btn">Report Incident</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Report Form Section -->
+    <section class="report-form-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Report an Incident</h2>
+                <p>Help us build peaceful communities by reporting incidents that need attention and resolution.</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="incident-report-form">
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="incident-type" class="required">Incident Type</label>
+                                <select class="form-control" id="incident-type" required>
+                                    <option value="">Select incident type</option>
+                                    <option value="conflict">Community Conflict</option>
+                                    <option value="dispute">Neighborhood Dispute</option>
+                                    <option value="vandalism">Vandalism</option>
+                                    <option value="violence">Violence</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="urgency" class="required">Urgency Level</label>
+                                <select class="form-control" id="urgency" required>
+                                    <option value="">Select urgency level</option>
+                                    <option value="low">Low - No immediate action needed</option>
+                                    <option value="medium">Medium - Attention required soon</option>
+                                    <option value="high">High - Immediate attention needed</option>
+                                    <option value="critical">Critical - Emergency response required</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="title" class="required">Incident Title</label>
+                        <input type="text" class="form-control" id="title" placeholder="Brief description of the incident" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="description" class="required">Detailed Description</label>
+                        <textarea class="form-control" id="description" placeholder="Please provide a detailed account of what happened, including people involved, location, and any other relevant details." required></textarea>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="location" class="required">Location</label>
+                                <input type="text" class="form-control" id="location" placeholder="Where did this happen?" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="date" class="required">Date of Incident</label>
+                                <input type="date" class="form-control" id="date" required>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="media">Upload Evidence (Photos, Videos, Documents)</label>
+                        <div class="file-upload" id="drop-area">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                            <p>Drag and drop files here or click to browse</p>
+                            <button type="button" class="btn btn-outline">Select Files</button>
+                            <input type="file" class="file-input" id="media" multiple accept="image/*,video/*,.pdf,.doc,.docx">
+                        </div>
+                        <div class="upload-preview" id="upload-preview"></div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="contact-name">Your Name (Optional)</label>
+                        <input type="text" class="form-control" id="contact-name" placeholder="If you wish to be contacted">
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="email">Email (Optional)</label>
+                                <input type="email" class="form-control" id="email" placeholder="Your email address">
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <div class="form-group">
+                                <label for="phone">Phone (Optional)</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="Your phone number">
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="privacy-notice">
+                        <h4><i class="fas fa-shield-alt"></i> Privacy Notice</h4>
+                        <p>Your personal information will be kept confidential and will only be used to contact you for follow-up on this report. You may choose to submit anonymously, but this may limit our ability to follow up on your report.</p>
+                    </div>
+                    
+                    <div class="form-group">
+                        <div class="form-check">
+                            <input type="checkbox" class="form-check-input" id="anonymous">
+                            <label class="form-check-label" for="anonymous">Submit anonymously</label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-footer">
+                        <p>Fields marked with * are required</p>
+                        <button type="submit" class="btn">Submit Report</button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-column">
+                    <h3>About C.O.P.E.R</h3>
+                    <p>The Community Peace Reporters Network is a non-profit organization dedicated to building peaceful communities through ethical reporting and conflict resolution.</p>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                            <li><a href="#">Home</a></li>
+                        <li><a href="about.html">Our Programs</a></li>
+                        <li><a href="archive.html">Incident Archive</a></li>
+                        <li><a href="archive.html">Training Resources</a></li>
+                        <li><a href="get-involved.html">Volunteer</a></li>
+                        <li><a href="reports.html">Report Incidents</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> No 12 Lingu Crescent Wuse 2 Abuja</li>
+                        <li><i class="fas fa-phone"></i>+234 802 361 8600</li>
+                        <li><i class="fas fa-envelope"></i> info@communitypeace.org</li>
+                    </ul>
+                </div>
+                <div id="contact" class="footer-column">
+                    <h3>Follow Us</h3>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2025 Community Peace Reporters Network (C.O.P.E.R). All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Success Modal -->
+    <div class="modal-overlay" id="success-modal">
+        <div class="modal">
+            <div class="modal-icon">
+                <i class="fas fa-check-circle"></i>
+            </div>
+            <h3>Report Submitted Successfully!</h3>
+            <p>Thank you for helping us build a more peaceful community. Your report has been received and will be reviewed by our team.</p>
+            <div class="modal-actions">
+                <button class="btn" id="modal-close">Close</button>
+                <a href="index.html" class="btn btn-secondary">Return to Home</a>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
